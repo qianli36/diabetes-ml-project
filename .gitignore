@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# macOS
+.DS_Store
+
+# Data (optional - 如果數據太大可以不上傳)
+# data/raw/*.csv
+
+# Models (optional - 模型文件通常很大)
+# models/*.pkl
